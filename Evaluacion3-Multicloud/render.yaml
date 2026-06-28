@@ -7,3 +7,5 @@ services:
     envVars:
       - key: DB_HOST
         value: "Base-de-Datos-Supabase-Conectada"
+      - key: PORT
+        value: "8000"
