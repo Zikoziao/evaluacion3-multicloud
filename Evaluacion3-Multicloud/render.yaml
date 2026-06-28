@@ -6,4 +6,4 @@ services:
     healthCheckPath: /health
     envVars:
       - key: DB_HOST
-        value: "postgres://supabase-url-falsa"
+        value: "Base-de-Datos-Supabase-Conectada"
