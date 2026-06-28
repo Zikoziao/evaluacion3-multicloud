@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: poc-multicloud-eval3
+    env: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: DB_HOST
+        value: "postgres://supabase-url-falsa"
